@@ -1,4 +1,4 @@
-# 易雨杰 · YYJ138
+#  YYJ138
 
 汕头大学计算机科学与技术专业 2024 级本科（2028 届）。做 Android 客户端与后端服务，也做把模型接进实际产品的那一层。
 
@@ -15,9 +15,9 @@
 
 ## 代表项目
 
-- **[Secura 安引](https://github.com/STU-team/Secura)**　面向中老年用户的 Android 引导助手：一句话唤起、读取当前屏幕、分步高亮与慢速播报，支付与授权环节拦截并交回家属。`Kotlin` `无障碍服务` `sherpa-onnx 离线唤醒`
+- **[Secura](https://github.com/STU-team/Secura)**　面向中老年用户的 Android 引导助手：一句话唤起、读取当前屏幕、分步高亮与慢速播报，支付与授权环节拦截并交回家属。`Kotlin` `无障碍服务` `sherpa-onnx 离线唤醒`
 
-- **[ClassPath 课表导航](https://github.com/STU-team/ClassPath)**　微信小程序室内导航：导入教务课表后点课程即出路线，楼层之间按电梯楼梯可达性切换，8 层 623 节点离线地图。`JavaScript` `A* 寻路` `微信小程序`
+- **[ClassPath](https://github.com/STU-team/ClassPath)**　微信小程序室内导航：导入教务课表后点课程即出路线，楼层之间按电梯楼梯可达性切换，8 层 623 节点离线地图。`JavaScript` `A* 寻路` `微信小程序`
 
 - **[topological-sort](https://github.com/STU-team/topological-sort)**　Java Swing 拓扑排序工具：枚举全部合法拓扑序，分层与环形双布局可视化，环路径高亮定位。`Java` `Swing` `图算法`
 
