@@ -15,12 +15,13 @@
 
 ## 代表项目
 
-| 项目 | 做什么 | 技术栈 |
-| --- | --- | --- |
-| [Secura 安引](https://github.com/STU-team/Secura) | 面向中老年用户的 Android 引导助手：一句话唤起、读取屏幕、分步高亮与慢速播报，支付与授权环节拦截交回家属 | Kotlin、无障碍服务、sherpa-onnx 离线唤醒 |
-| [ClassPath 课表导航](https://github.com/STU-team/ClassPath) | 微信小程序室内导航：导入教务课表后点课程即出路线，楼层之间按电梯楼梯可达性切换，8 层 623 节点离线地图 | JavaScript、A\* 寻路、微信小程序 |
-| [topological-sort](https://github.com/STU-team/topological-sort) | Java Swing 拓扑排序工具：枚举全部合法拓扑序，分层与环形双布局可视化，环路径高亮定位 | Java、Swing、图算法 |
-| [Study_Room_Reservation](https://github.com/STU-team/Study_Room_Reservation) | 按 MDA 流程从 CIM 到 PIM 建模的自习室预约系统，覆盖座位查询、预约、签到签退与信用分 | Java、Swing、UML、JUnit 5 |
+- **[Secura 安引](https://github.com/STU-team/Secura)**　面向中老年用户的 Android 引导助手：一句话唤起、读取当前屏幕、分步高亮与慢速播报，支付与授权环节拦截并交回家属。`Kotlin` `无障碍服务` `sherpa-onnx 离线唤醒`
+
+- **[ClassPath 课表导航](https://github.com/STU-team/ClassPath)**　微信小程序室内导航：导入教务课表后点课程即出路线，楼层之间按电梯楼梯可达性切换，8 层 623 节点离线地图。`JavaScript` `A* 寻路` `微信小程序`
+
+- **[topological-sort](https://github.com/STU-team/topological-sort)**　Java Swing 拓扑排序工具：枚举全部合法拓扑序，分层与环形双布局可视化，环路径高亮定位。`Java` `Swing` `图算法`
+
+- **[Study_Room_Reservation](https://github.com/STU-team/Study_Room_Reservation)**　按 MDA 流程从 CIM 到 PIM 建模的自习室预约系统，覆盖座位查询、预约、签到签退与信用分。`Java` `Swing` `UML` `JUnit 5`
 
 ## 其他项目
 
